@@ -883,7 +883,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
   var DIR_LISTA = 'situacionfacil.es@gmail.com';
   $('l-mailto').addEventListener('click', function(){
     if (window.goatcounter && window.goatcounter.count) {
-      window.goatcounter.count({path:'lista-situacion-de-aprendizaje-es', title:'Clic lista de espera', event:true});
+      window.goatcounter.count({path:location.host+'/lista-situacion-de-aprendizaje-es', title:'Clic lista de espera', event:true});
     }
   });
   $('l-copiar').addEventListener('click', function(){
