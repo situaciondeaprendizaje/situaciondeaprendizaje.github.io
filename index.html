@@ -311,7 +311,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 /* pie */
 .dl-pie{background:#fff;border-top:1px solid var(--dl-borde);padding:3rem 0 1.5rem;margin-top:0;font-size:.95rem;color:var(--dl-gris)}
 .dl-pie-cols{display:grid;grid-template-columns:1fr;gap:1.6rem}
-@media(min-width:760px){.dl-pie-cols{grid-template-columns:1.4fr 1.3fr 1fr .8fr}}
+@media(min-width:760px){.dl-pie-cols{grid-template-columns:1.3fr 1fr 1.1fr 1fr .7fr}}
 .dl-pie h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dl-marino);margin:0 0 .7rem}
 .dl-pie ul{list-style:none;margin:0;padding:0}
 .dl-pie li{margin:.4rem 0}
@@ -323,6 +323,10 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 .dl-pie-baja p{margin:.2rem 0}
 .dl-pie-baja a{text-decoration:underline}
 @media print{.dl-cab,.dl-pie,.dl-hero,.dl-prod,.dl-pasos,.dl-faq{display:none!important}.dl-banda{box-shadow:none;background:none}#herramienta form{box-shadow:none}.hoja,.doc{border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}}
+.dl-cursos{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin:1.2rem 0 0;padding:0;list-style:none}
+.dl-cursos a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .9rem;border:1px solid var(--dl-borde);border-radius:999px;background:#fff;color:var(--dl-marino);font-weight:600;text-decoration:none}
+.dl-cursos a:hover{border-color:var(--dl-azul)}
+@media(min-width:760px) and (max-width:1023px){.dl-pie-cols{grid-template-columns:1fr 1fr 1fr}}
 </style>
 <script>window.goatcounter={path:function(p){return location.host+p}}</script>
 <script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -580,6 +584,12 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 </div>
 </section>
 
+<section class="bloque" id="por-curso" aria-labelledby="t-por-curso"><div class="cont">
+  <h2 id="t-por-curso">Situación de aprendizaje por curso de Primaria</h2>
+  <p>Un ejemplo completo y distinto para cada curso, con los criterios de evaluación y saberes básicos de su ciclo según el Real Decreto 157/2022.</p>
+  <ul class="dl-cursos" aria-label="Situación de aprendizaje por curso"><li><a href="/primaria/1-curso/">1.º de Primaria</a></li><li><a href="/primaria/2-curso/">2.º de Primaria</a></li><li><a href="/primaria/3-curso/">3.º de Primaria</a></li><li><a href="/primaria/4-curso/">4.º de Primaria</a></li><li><a href="/primaria/5-curso/">5.º de Primaria</a></li><li><a href="/primaria/6-curso/">6.º de Primaria</a></li></ul>
+</div></section>
+
 <section id="lista" class="dl-prod bloque dl-sec" aria-labelledby="t-lista"><div class="cont">
     <p class="dl-ceja">En preparación · lista de espera</p>
     <h2 id="t-lista" class="dl-titulo-c">¿Y si la IA te hace el borrador?</h2>
@@ -665,6 +675,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
       <div class="dl-pie-marca"><a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="14" fill="#16133f"/><path d="M14 6.5l1.9 4.6 4.6 1.9-4.6 1.9L14 19.5l-1.9-4.6L7.5 13l4.6-1.9z" fill="#fff"/><circle cx="20" cy="20" r="2.2" fill="#60a5fa"/></svg><span><span class="dl-m1">Situación de Aprendizaje</span> <b>Fácil</b></span></a>
         <p>Plantilla gratis de situación de aprendizaje LOMLOE para docentes de España.</p></div>
       <div><h2>Herramientas gratis</h2><ul><li><a href="#herramienta">Situación de aprendizaje LOMLOE</a></li></ul></div>
+      <div><h2>Primaria por curso</h2><ul><li><a href="/primaria/1-curso/">1.º de Primaria</a></li><li><a href="/primaria/2-curso/">2.º de Primaria</a></li><li><a href="/primaria/3-curso/">3.º de Primaria</a></li><li><a href="/primaria/4-curso/">4.º de Primaria</a></li><li><a href="/primaria/5-curso/">5.º de Primaria</a></li><li><a href="/primaria/6-curso/">6.º de Primaria</a></li></ul></div>
       <div><h2>Situación de Aprendizaje Fácil</h2><ul><li><a href="#lista">Lista de espera</a></li><li><a href="#ejemplo">Ejemplo completo</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a></li><li><a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a></li></ul></div>
     </div>
@@ -734,6 +745,13 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
   $('f-etapa').addEventListener('change', ajustarEtapa);
   $('form-sa').addEventListener('reset', function(){ setTimeout(function(){ ajustarEtapa(); resumenDesc(false); }, 0); });
   ajustarEtapa();
+  // ?curso=N (1-6): abre la plantilla con Primaria y el curso puestos
+  (function(){
+    var m = /[?&]curso=([1-6])(?:&|$)/.exec(location.search); if (!m) return;
+    var n = +m[1], cic = ['primer','segundo','tercer'][Math.floor((n-1)/2)];
+    $('f-etapa').value = 'primaria'; ajustarEtapa();
+    if (!$('f-curso').value) $('f-curso').value = n + '.º (' + cic + ' ciclo)';
+  })();
 
   var etapaTxt = {infantil:'Educación Infantil', primaria:'Educación Primaria', eso:'Educación Secundaria Obligatoria', bach:'Bachillerato'};
 
