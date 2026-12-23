@@ -155,7 +155,7 @@
     h += '<h3>Rúbrica</h3><table class="d-tabla d-rub"><thead><tr><th>Criterio</th><th>En inicio</th><th>En desarrollo</th><th>Adquirido</th><th>Avanzado</th></tr></thead><tbody>' +
       CR.map(function (k) { var x = nucleo(k[2]); return '<tr><td><b>' + pref + ' ' + k[0] + '</b></td><td>Con ayuda constante, se inicia en ' + x + '.</td><td>Con alguna ayuda, logra en parte ' + x + '.</td><td>Logra de forma autónoma ' + x + '.</td><td>Logra con autonomía ' + x + ' y lo aplica o explica en situaciones nuevas.</td></tr>'; }).join('') +
       '</tbody></table><p class="d-peq">Rúbrica orientativa por grado de autonomía. Ajusta los indicadores al texto del criterio y a la normativa de evaluación de tu comunidad.</p>';
-    h += '<p class="d-aviso">Documento generado con Situación de Aprendizaje Fácil (situaciondeaprendizaje.github.io), herramienta independiente y no oficial. Los textos de competencias, criterios, saberes y descriptores son los del Real Decreto 157/2022; tu comunidad autónoma puede redactarlos o repartirlos de otra forma: revísalos con su decreto.</p>';
+    h += '<p class="d-aviso">Documento generado con Situación de Aprendizaje Fácil (situaciondeaprendizaje.operadoradigital.es), herramienta independiente y no oficial. Los textos de competencias, criterios, saberes y descriptores son los del Real Decreto 157/2022; tu comunidad autónoma puede redactarlos o repartirlos de otra forma: revísalos con su decreto.</p>';
     $('#g-doc').innerHTML = h;
     $('#g-resultado').hidden = false;
     $('#g-resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
