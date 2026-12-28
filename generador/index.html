@@ -403,6 +403,8 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
     <p>Estamos preparando la versión con IA: redactará las actividades a partir de tu tema y de tu grupo, con los elementos curriculares conectados. Aún no está disponible. Precio de lanzamiento previsto: 4,99 € (pago único).</p>
     <p class="g-acc"><a class="dl-pildora" href="/preventa/" data-comprar>Comprar en preventa · 4,99 €</a></p>
     <p class="g-cuenta">En la preventa no se cobra nada ni se piden datos de pago.</p>
+    <p class="dl-nota"><a href="/pack-lomloe/" data-pack>¿Las 38 situaciones de aprendizaje en un Word? Mira el pack (aún no se vende)</a></p>
+
   </div>
 </div>
 </div></section>
@@ -426,5 +428,6 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 </footer>
 <script src="datos.js"></script>
 <script src="app.js"></script>
+<script>document.querySelectorAll('a[data-pack]').forEach(function(a){a.addEventListener('click',function(){window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:location.host+location.pathname+'clic-pack',title:'Clic pack LOMLOE',event:true})})})</script>
 </body>
 </html>

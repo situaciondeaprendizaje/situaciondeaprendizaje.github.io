@@ -607,6 +607,8 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 <a class="dl-sec-btn" id="l-mailto" href="mailto:situacionfacil.es@gmail.com?subject=Lista%20de%20espera%20%E2%80%94%20Situaci%C3%B3n%20de%20Aprendizaje%20F%C3%A1cil%20%28Espa%C3%B1a%29&amp;body=Hola%2C%20quiero%20que%20me%20avis%C3%A9is%20cuando%20est%C3%A9%20listo%20el%20generador%20con%20IA%20de%20situaciones%20de%20aprendizaje%20para%20Espa%C3%B1a.%0A%0A(Puedes%20a%C3%B1adir%20tu%20nivel%2C%20grado%20o%20lo%20que%20m%C3%A1s%20te%20ayudar%C3%ADa.)">O solo avisarme <span aria-hidden="true">→</span></a>
       <a class="dl-sec-btn" href="#ejemplo">Ver el ejemplo completo</a>
     </div>
+    <p class="dl-nota"><a href="/pack-lomloe/" data-pack>¿Las 38 situaciones de aprendizaje en un Word? Mira el pack (aún no se vende)</a></p>
+
     <div class="dl-mas">
       <p>¿No se abre tu correo? Escríbenos a <strong>situacionfacil.es@gmail.com</strong> con el asunto «Lista de espera — Situación de Aprendizaje Fácil (España)».</p>
       <p><button type="button" class="btn sec peq" id="l-copiar">Copiar dirección</button></p>
@@ -925,5 +927,6 @@ m.addEventListener("focusout",function(e){if(m.open&&!m.contains(e.relatedTarget
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus();}});})();
 </script>
 <script>document.querySelectorAll('a[data-comprar]').forEach(function(a){a.addEventListener('click',function(){window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:location.host+location.pathname+'clic-comprar',title:'Clic Comprar',event:true})})})</script>
+<script>document.querySelectorAll('a[data-pack]').forEach(function(a){a.addEventListener('click',function(){window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:location.host+location.pathname+'clic-pack',title:'Clic pack LOMLOE',event:true})})})</script>
 </body>
 </html>
